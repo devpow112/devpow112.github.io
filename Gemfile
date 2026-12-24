@@ -1,10 +1,10 @@
 source "https://rubygems.org"
 
-gem "github-pages", "~> 232", group: :jekyll_plugins
+gem "github-pages", "~> 233", group: :jekyll_plugins
 
 group :jekyll_plugins do
-  gem "jekyll-feed", "~> 0.17.0"
-  gem "jekyll-remote-theme", "~> 0.4.3"
+  gem "jekyll-feed", "~> 0.18.0"
+  gem "jekyll-remote-theme", "~> 0.6.2"
 end
 
 platforms :mingw, :x64_mingw, :mswin, :jruby do
